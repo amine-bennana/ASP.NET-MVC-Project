@@ -396,3 +396,4 @@ C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\refint\Ca
 C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\CafeRestaurant.pdb
 C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\CafeRestaurant.genruntimeconfig.cache
 C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\ref\CafeRestaurant.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\CafeRestaurant.sourcelink.json
