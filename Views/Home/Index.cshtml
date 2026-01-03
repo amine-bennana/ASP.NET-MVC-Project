@@ -1,0 +1,121 @@
+﻿@model List<CafeRestaurant.Models.MenuItem>
+@{
+    ViewData["Title"] = "Home";
+}
+
+<!-- Hero Section -->
+<section class="hero-section">
+    <div class="container">
+        <h1 class="display-3 fw-bold mb-4">Welcome to Café Bennana</h1>
+        <p class="lead mb-5">Experience the finest coffee and homemade pastries in town</p>
+        <a href="/Home/Menu" class="btn btn-primary btn-lg px-5">View Our Menu</a>
+    </div>
+</section>
+
+<!-- Welcome Section -->
+<section class="container my-5">
+    <div class="row align-items-center">
+        <div class="col-lg-6">
+            <h2 class="fw-bold mb-4">A Perfect Blend of Taste & Ambiance</h2>
+            <p class="lead">At Café Bennana, we're passionate about serving the highest quality coffee and food in a warm and welcoming environment. Our baristas are trained to craft the perfect cup of coffee, and our chefs prepare delicious meals using locally-sourced ingredients.</p>
+            <a href="/Home/About" class="btn btn-outline-dark mt-3">Our Story</a>
+        </div>
+        <div class="col-lg-6">
+            <img src="/images/cafe-interior.jpg" alt="Café Interior" class="img-fluid rounded shadow">
+        </div>
+    </div>
+</section>
+
+<!-- Featured Items -->
+<section class="bg-light py-5">
+    <div class="container">
+        <h2 class="text-center mb-5 fw-bold">Our Specialties</h2>
+        <div class="row">
+            @foreach (var item in Model)
+            {
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <img src="@item.ImageUrl" class="card-img-top" alt="@item.Name">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">@item.Name</h5>
+                            <p class="card-text">@item.Description</p>
+                            <p class="h5 text-primary">$@item.Price</p>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+        <div class="text-center mt-4">
+            <a href="/Home/Menu" class="btn btn-primary">View Full Menu</a>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials -->
+<section class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-5 fw-bold">What Our Customers Say</h2>
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 p-4">
+                    <div class="d-flex align-items-center mb-3">
+                        <i class="fas fa-quote-left fa-2x text-muted me-3"></i>
+                        <p class="mb-0 fst-italic">The best coffee in town! I come here every morning before work.</p>
+                    </div>
+                    <div class="d-flex align-items-center">
+                        <div class="me-3">
+                            <div class="bg-secondary rounded-circle" style="width: 50px; height: 50px;"></div>
+                        </div>
+                        <div>
+                            <h6 class="mb-0">Sarah Johnson</h6>
+                            <small class="text-muted">Regular Customer</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 p-4">
+                    <div class="d-flex align-items-center mb-3">
+                        <i class="fas fa-quote-left fa-2x text-muted me-3"></i>
+                        <p class="mb-0 fst-italic">Amazing atmosphere and even better food. The avocado toast is to die for!</p>
+                    </div>
+                    <div class="d-flex align-items-center">
+                        <div class="me-3">
+                            <div class="bg-secondary rounded-circle" style="width: 50px; height: 50px;"></div>
+                        </div>
+                        <div>
+                            <h6 class="mb-0">Michael Chen</h6>
+                            <small class="text-muted">Food Blogger</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 p-4">
+                    <div class="d-flex align-items-center mb-3">
+                        <i class="fas fa-quote-left fa-2x text-muted me-3"></i>
+                        <p class="mb-0 fst-italic">Perfect spot for working remotely. Great coffee and fast WiFi!</p>
+                    </div>
+                    <div class="d-flex align-items-center">
+                        <div class="me-3">
+                            <div class="bg-secondary rounded-circle" style="width: 50px; height: 50px;"></div>
+                        </div>
+                        <div>
+                            <h6 class="mb-0">David Kim</h6>
+                            <small class="text-muted">Digital Nomad</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Call to Action -->
+<section class="py-5" style="background-color: #8B4513; color: white;">
+    <div class="container text-center">
+        <h2 class="mb-4">Visit Us Today</h2>
+        <p class="lead mb-4">We're open 7 days a week. Come experience the best coffee in town!</p>
+        <a href="/Home/Contact" class="btn btn-light btn-lg px-5">Get Directions</a>
+    </div>
+</section>

@@ -1,0 +1,149 @@
+@model CafeRestaurant.Models.AboutViewModel
+@{
+    ViewData["Title"] = "About Us";
+}
+
+<!-- About Header -->
+<section class="py-5 bg-light">
+    <div class="container text-center">
+        <h1 class="display-4 fw-bold mb-3">@Model.Title</h1>
+        <p class="lead">Discover the story behind Café Bennana</p>
+    </div>
+</section>
+
+<!-- Our Story -->
+<section class="py-5">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <h2 class="fw-bold mb-4">Our Journey</h2>
+                <p class="lead">@Model.Description</p>
+                <p>Founded in 2020 by coffee enthusiasts, Cafe Bennana was born out of a passion for exceptional coffee and a desire to create a welcoming space for the community. What started as a small coffee cart has grown into one of the most beloved cafes in the city.</p>
+                <p>We take pride in sourcing our beans from sustainable farms around the world and roasting them to perfection in-house. Our skilled baristas are trained to bring out the best in every cup.</p>
+            </div>
+            <div class="col-lg-6">
+                <img src="/images/coffee-beans.jpg" alt="Coffee Beans" class="img-fluid rounded shadow">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Our Values -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center mb-5 fw-bold">Our Values</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 border-0 text-center p-4">
+                    <div class="mb-3">
+                        <i class="fas fa-seedling fa-3x text-primary"></i>
+                    </div>
+                    <h4>Sustainability</h4>
+                    <p>We're committed to environmentally friendly practices, from compostable packaging to ethically sourced ingredients.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 border-0 text-center p-4">
+                    <div class="mb-3">
+                        <i class="fas fa-heart fa-3x text-primary"></i>
+                    </div>
+                    <h4>Quality</h4>
+                    <p>We serve only the finest ingredients, prepared with care and attention to detail in every dish and drink.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 border-0 text-center p-4">
+                    <div class="mb-3">
+                        <i class="fas fa-users fa-3x text-primary"></i>
+                    </div>
+                    <h4>Community</h4>
+                    <p>We believe in building connections and creating a welcoming space for everyone who walks through our doors.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Our Team -->
+<section class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-5 fw-bold">Meet Our Team</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card border-0 text-center">
+                    <div class="position-relative">
+                        <img src="/images/team/barista1.jpg" class="card-img-top" alt="Head Barista">
+                        <div class="position-absolute bottom-0 start-50 translate-middle-x mb-n3">
+                            <div class="bg-white rounded-circle p-2 shadow">
+                                <i class="fas fa-mug-hot fa-2x text-primary"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-body mt-4">
+                        <h5 class="card-title mb-1">Alex Johnson</h5>
+                        <p class="text-muted">Head Barista</p>
+                        <p class="card-text">With over 10 years of experience, Alex crafts the perfect cup every time.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card border-0 text-center">
+                    <div class="position-relative">
+                        <img src="/images/team/chef.jpg" class="card-img-top" alt="Head Chef">
+                        <div class="position-absolute bottom-0 start-50 translate-middle-x mb-n3">
+                            <div class="bg-white rounded-circle p-2 shadow">
+                                <i class="fas fa-utensils fa-2x text-primary"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-body mt-4">
+                        <h5 class="card-title mb-1">Maria Garcia</h5>
+                        <p class="text-muted">Head Chef</p>
+                        <p class="card-text">Maria brings her culinary expertise to create our delicious menu items from scratch.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card border-0 text-center">
+                    <div class="position-relative">
+                        <img src="/images/team/manager.jpg" class="card-img-top" alt="Café Manager">
+                        <div class="position-absolute bottom-0 start-50 translate-middle-x mb-n3">
+                            <div class="bg-white rounded-circle p-2 shadow">
+                                <i class="fas fa-user-tie fa-2x text-primary"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-body mt-4">
+                        <h5 class="card-title mb-1">David Kim</h5>
+                        <p class="text-muted">Café Manager</p>
+                        <p class="card-text">David ensures everything runs smoothly and that every guest has an exceptional experience.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Visit Us -->
+<section class="py-5 bg-light">
+    <div class="container text-center">
+        <h2 class="mb-4">Visit Us</h2>
+        <p class="lead mb-4">We'd love to welcome you to Café Delight</p>
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="card border-0 shadow-sm">
+                    <div class="card-body p-4">
+                        <h4 class="mb-4">Opening Hours</h4>
+                        <ul class="list-unstyled">
+                            @foreach (var hour in Model.Hours)
+                            {
+                                <li class="mb-2">@hour</li>
+                            }
+                        </ul>
+                        <a href="/Home/Contact" class="btn btn-primary mt-3">Get Directions</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

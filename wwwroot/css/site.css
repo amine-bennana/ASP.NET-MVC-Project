@@ -1,0 +1,74 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #8B4513;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+
+/* Hero Section with Background Image */
+.hero-section {
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+              url('https://www.bing.com/images/search?view=detailV2&ccid=W8ibYUV7&id=A50BFE0CD4E41C6915AE6DF1737C6D332272BAE6&thid=OIP.W8ibYUV7X4CNXV354LK8sgHaEO&mediaurl=https%3A%2F%2Fstatic.vecteezy.com%2Fsystem%2Fresources%2Fpreviews%2F024%2F655%2F353%2Fnon_2x%2Fcoffee-shop-window-frames-city-life-abstract-heat-generated-by-ai-free-photo.jpg&cdnurl=https%3A%2F%2Fth.bing.com%2Fth%2Fid%2FR.5bc89b61457b5f808d5d5df9e0b2bcb2%3Frik%3D5rpyIjNtfHPxbQ%26pid%3DImgRaw%26r%3D0&exph=980&expw=1715&q=cafe+backgraound&FORM=IRPRST&ck=B6D5C523B9ADDF0161C864983673CBFE&selectedIndex=3&itb=0&cw=1721&ch=860&ajaxhist=0&ajaxserp=0');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
+  padding: 150px 0;
+  text-align: center;
+  margin-top: -30px; /* To account for any default margin */
+}
+
+.hero-section h1 {
+  font-size: 3.5rem;
+  font-weight: 700;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.hero-section p {
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.hero-section .btn {
+  padding: 12px 30px;
+  font-size: 1.2rem;
+  border-radius: 30px;
+  transition: all 0.3s ease;
+}
+
+.hero-section .btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Override Bootstrap's text-primary color with café color */
+.text-primary {
+  --bs-text-opacity: 1;
+  color: #8B4513 !important;
+}
+
+.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
+  color: var(--bs-secondary-color);
+  text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
+  text-align: start;
+}

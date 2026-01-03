@@ -1,0 +1,211 @@
+@model CafeRestaurant.Models.ContactViewModel
+@{
+    ViewData["Title"] = "Contact Us";
+}
+
+<!-- Contact Header -->
+<section class="py-5 bg-light">
+    <div class="container text-center">
+        <h1 class="display-4 fw-bold mb-3">Contact Us</h1>
+        <p class="lead">We'd love to hear from you</p>
+    </div>
+</section>
+
+<!-- Contact Form and Info -->
+<section class="py-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-6 mb-5 mb-lg-0">
+                <div class="card border-0 shadow-sm h-100">
+                    <div class="card-body p-5">
+                        <h2 class="mb-4">Send us a Message</h2>
+                        <form id="contactForm">
+                            <div class="mb-3">
+                                <label for="name" class="form-label">Name</label>
+                                <input type="text" class="form-control" id="name" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Email</label>
+                                <input type="email" class="form-control" id="email" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="subject" class="form-label">Subject</label>
+                                <input type="text" class="form-control" id="subject" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="message" class="form-label">Message</label>
+                                <textarea class="form-control" id="message" rows="5" required></textarea>
+                            </div>
+                            <div id="formAlert" class="alert d-none" role="alert"></div>
+                            <button type="submit" class="btn btn-primary" id="submitButton">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="card border-0 shadow-sm h-100">
+                    <div class="card-body p-5">
+                        <h2 class="mb-4">Get in Touch</h2>
+                        <div class="mb-4">
+                            <h5><i class="fas fa-map-marker-alt text-primary me-2"></i> Address</h5>
+                            <p class="ms-4">@Model.Address</p>
+                        </div>
+                        <div class="mb-4">
+                            <h5><i class="fas fa-phone-alt text-primary me-2"></i> Phone</h5>
+                            <p class="ms-4">@Model.Phone</p>
+                        </div>
+                        <div class="mb-4">
+                            <h5><i class="fas fa-envelope text-primary me-2"></i> Email</h5>
+                            <p class="ms-4">@Model.Email</p>
+                        </div>
+                        <div class="mb-4">
+                            <h5><i class="far fa-clock text-primary me-2"></i> Opening Hours</h5>
+                            <ul class="list-unstyled ms-4">
+                                <li>Monday - Friday: 7:00 AM - 8:00 PM</li>
+                                <li>Saturday: 8:00 AM - 9:00 PM</li>
+                                <li>Sunday: 8:00 AM - 6:00 PM</li>
+                            </ul>
+                        </div>
+                        <div class="social-links mt-4">
+                            <h5 class="mb-3">Follow Us</h5>
+                            <a href="#" class="text-decoration-none me-3">
+                                <i class="fab fa-facebook-f fa-2x text-primary"></i>
+                            </a>
+                            <a href="#" class="text-decoration-none me-3">
+                                <i class="fab fa-instagram fa-2x text-primary"></i>
+                            </a>
+                            <a href="#" class="text-decoration-none me-3">
+                                <i class="fab fa-twitter fa-2x text-primary"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+</section>
+
+<script>
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        const submitButton = document.getElementById('submitButton');
+        const alertBox = document.getElementById('formAlert');
+        
+        submitButton.disabled = true;
+        submitButton.innerHTML = '<span class="spinner-border spinner-border-sm" role="status" aria-hidden="true"></span> Sending...';
+        
+        const data = {
+            name: document.getElementById('name').value,
+            email: document.getElementById('email').value,
+            subject: document.getElementById('subject').value,
+            message: document.getElementById('message').value
+        };
+        
+        fetch('/Home/Contact', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify(data)
+        })
+        .then(response => response.json())
+        .then(result => {
+            alertBox.classList.remove('d-none', 'alert-success', 'alert-danger');
+            
+            if (result.success) {
+                alertBox.classList.add('alert-success');
+                alertBox.textContent = result.message;
+                document.getElementById('contactForm').reset();
+            } else {
+                alertBox.classList.add('alert-danger');
+                alertBox.textContent = result.message || 'An error occurred. Please try again.';
+            }
+            alertBox.classList.remove('d-none');
+        })
+        .catch(error => {
+            alertBox.classList.remove('d-none', 'alert-success', 'alert-danger');
+            alertBox.classList.add('alert-danger');
+            alertBox.textContent = 'An error occurred. Please try again.';
+            alertBox.classList.remove('d-none');
+            console.error('Error:', error);
+        })
+        .finally(() => {
+            submitButton.disabled = false;
+            submitButton.textContent = 'Send Message';
+        });
+    });
+</script>
+
+<!-- Map -->
+<section class="py-0">
+    <div class="container-fluid p-0">
+        <div class="map-container" style="height: 400px;">
+            <iframe src="@Model.MapEmbedUrl" 
+                    width="100%" 
+                    height="100%" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ Section -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center mb-5">Frequently Asked Questions</h2>
+        <div class="accordion" id="faqAccordion">
+            <div class="accordion-item mb-3 border-0 shadow-sm">
+                <h3 class="accordion-header" id="headingOne">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                        Do you take reservations?
+                    </button>
+                </h3>
+                <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        Yes, we accept reservations for parties of 6 or more. For smaller groups, we operate on a first-come, first-served basis. You can call us at @Model.Phone to make a reservation.
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item mb-3 border-0 shadow-sm">
+                <h3 class="accordion-header" id="headingTwo">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                        Do you have vegetarian/vegan options?
+                    </button>
+                </h3>
+                <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        Absolutely! We offer a variety of vegetarian and vegan options clearly marked on our menu. Our kitchen staff is happy to accommodate dietary restrictions - just let your server know about any special requests.
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item mb-3 border-0 shadow-sm">
+                <h3 class="accordion-header" id="headingThree">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                        Is there parking available?
+                    </button>
+                </h3>
+                <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        We have limited street parking available in front of the café, and there's a public parking garage just one block away on Main Street. We also offer bike racks for cyclists.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Call to Action -->
+<section class="py-5" style="background-color: #8B4513; color: white;">
+    <div class="container text-center">
+        <h2 class="mb-4">Have More Questions?</h2>
+        <p class="lead mb-4">We're here to help! Visit us or give us a call.</p>
+        <a href="tel:@Model.Phone" class="btn btn-light btn-lg px-5">
+            <i class="fas fa-phone-alt me-2"></i> Call Us Now
+        </a>
+    </div>
+</section>

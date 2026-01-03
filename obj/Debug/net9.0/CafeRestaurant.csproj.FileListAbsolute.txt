@@ -1,0 +1,398 @@
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\appsettings.json
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\CafeRestaurant.staticwebassets.runtime.json
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\CafeRestaurant.staticwebassets.endpoints.json
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\CafeRestaurant.exe
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\CafeRestaurant.deps.json
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\CafeRestaurant.runtimeconfig.json
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\CafeRestaurant.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\CafeRestaurant.pdb
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\CafeRestaurant.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\CafeRestaurant.AssemblyInfoInputs.cache
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\CafeRestaurant.AssemblyInfo.cs
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\CafeRestaurant.csproj.CoreCompileInputs.cache
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\CafeRestaurant.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\CafeRestaurant.RazorAssemblyInfo.cache
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\CafeRestaurant.RazorAssemblyInfo.cs
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\scopedcss\bundle\CafeRestaurant.styles.css
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\scopedcss\projectbundle\CafeRestaurant.bundle.scp.css
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\2e07au34z7-61n19gt1b8.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\996j6l0wuz-xtxxf3hu2r.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\rigy53bgqh-bqjiyaj88i.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\rpaaj1qtxi-c2jlpeoesf.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\p8bvepjeyk-erw9l3u2r3.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\2flald9vq7-aexeepp0ev.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\qoj6019zss-d7shbmvgxk.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\zmwbq77b49-ausgxo2sd3.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\yfntrwg3g0-k8d9w2qqmf.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\arakzx5kj1-cosvhxvwiu.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\70rcroib6t-ub07r2b239.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\y7ov4s5ddf-fvhpjtyr6v.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\c7ed8tia6b-b7pk76d08c.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\yu3skrly8p-fsbi9cje9m.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\266clb5adq-rzd6atqjts.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\bsy22l8pc0-ee0r1s7dh0.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\rkckzbk22l-dxx9fxp4il.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\9w3mqyifx3-jd9uben2k1.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\wxskehltcq-khv3u5hwcm.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\25dv5ieppf-r4e9w2rdcm.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\0395u5ggna-lcd1t2u6c8.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\5r0rly5kt9-c2oey78nd0.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\3t63xuzmvd-tdbxkamptv.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\yugdvsc2zy-j5mq2jizvt.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\kpiv5enss4-06098lyss8.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\ld8kfcj5ct-nvvlpmu67g.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\khri8zls7g-s35ty4nyc5.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\er6kaeqdc0-pj5nd1wqec.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\fjhbcyg4xo-46ein0sx1k.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\rtb1vas2qk-v0zj4ognzu.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\sypa85u1k6-37tfw0ft22.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\y8m64hwlo0-hrwsygsryq.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\74riyizn7h-pk9g2wxc8p.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\4dtx773nr1-ft3s53vfgj.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\v8hpx5y1qh-6cfz1n2cew.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\3ssptjq95i-6pdc2jztkx.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\3s2mwv3t2t-493y06b0oq.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\1m3ueux2sv-iovd86k7lj.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\90bais0qha-vr1egmr9el.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\cl7krhs67m-kbrnm935zg.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\0th25vix0i-jj8uyg4cgr.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\cmkusocy15-y7v9cxd14o.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\x9ylzbnnsk-notf2xhcfb.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\1j4vggrc8j-h1s4sie4z3.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\amhpajgk1i-63fj8s7r0e.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\rsgl86eqly-0j3bgjxly4.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\a83t559k02-47otxtyo56.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\phlb9i9bsc-4v8eqarkd7.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\jazrm8mv6j-356vix0kms.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\a2icgbof5v-83jwlth58m.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\0r3ws1acd4-mrlpezrjn3.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\saw96fsmly-lzl9nlhx6b.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\acdtftbp7x-ag7o75518u.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\6qsl70vow1-x0q3zqp4vz.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\59ayc66el1-0i3buxo5is.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\xpwizsh7hy-o1o13a6vjx.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\g4kdg7pmoe-ttgo8qnofa.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\3zovbb4s2g-2z0ns9nrw6.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\djd9xa8aqq-muycvpuwrr.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\gwmhdx3o4o-87fc7y1x7t.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\pcwkdhzvbi-mlv21k5csn.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\htx036siau-loaoogxlto.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\wmustakbj0-loaoogxlto.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\CafeRestaurant.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\refint\CafeRestaurant.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\CafeRestaurant.pdb
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\CafeRestaurant.genruntimeconfig.cache
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\ref\CafeRestaurant.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\compressed\2kk0t7ejyk-otx2b68vxv.gz
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\CafeRestaurant.csproj.AssemblyReference.cache
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\Humanizer.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\MySqlConnector.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\Pomelo.EntityFrameworkCore.MySql.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\obj\Debug\net9.0\CafeRest.E07303DC.Up2Date
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\AMINE BN\Desktop\ASP_NET_MVC\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\appsettings.json
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\CafeRestaurant.staticwebassets.runtime.json
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\CafeRestaurant.staticwebassets.endpoints.json
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\CafeRestaurant.exe
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\CafeRestaurant.deps.json
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\CafeRestaurant.runtimeconfig.json
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\CafeRestaurant.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\CafeRestaurant.pdb
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\Humanizer.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\Microsoft.Data.Sqlite.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\MySqlConnector.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\Pomelo.EntityFrameworkCore.MySql.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\SQLitePCLRaw.batteries_v2.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\SQLitePCLRaw.core.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\SQLitePCLRaw.provider.e_sqlite3.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\runtimes\browser-wasm\nativeassets\net9.0\e_sqlite3.a
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\runtimes\linux-arm\native\libe_sqlite3.so
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\runtimes\linux-arm64\native\libe_sqlite3.so
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\runtimes\linux-armel\native\libe_sqlite3.so
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\runtimes\linux-mips64\native\libe_sqlite3.so
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\runtimes\linux-musl-s390x\native\libe_sqlite3.so
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\runtimes\linux-s390x\native\libe_sqlite3.so
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\runtimes\linux-x64\native\libe_sqlite3.so
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\runtimes\linux-x86\native\libe_sqlite3.so
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\runtimes\win-arm\native\e_sqlite3.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\runtimes\win-arm64\native\e_sqlite3.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\runtimes\win-x64\native\e_sqlite3.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\bin\Debug\net9.0\runtimes\win-x86\native\e_sqlite3.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\CafeRestaurant.csproj.AssemblyReference.cache
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\CafeRestaurant.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\CafeRestaurant.AssemblyInfoInputs.cache
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\CafeRestaurant.AssemblyInfo.cs
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\CafeRestaurant.csproj.CoreCompileInputs.cache
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\CafeRestaurant.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\CafeRestaurant.RazorAssemblyInfo.cache
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\CafeRestaurant.RazorAssemblyInfo.cs
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\scopedcss\bundle\CafeRestaurant.styles.css
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\scopedcss\projectbundle\CafeRestaurant.bundle.scp.css
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\2kk0t7ejyk-otx2b68vxv.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\2e07au34z7-61n19gt1b8.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\996j6l0wuz-xtxxf3hu2r.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\rigy53bgqh-bqjiyaj88i.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\rpaaj1qtxi-c2jlpeoesf.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\p8bvepjeyk-erw9l3u2r3.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\2flald9vq7-aexeepp0ev.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\qoj6019zss-d7shbmvgxk.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\zmwbq77b49-ausgxo2sd3.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\yfntrwg3g0-k8d9w2qqmf.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\arakzx5kj1-cosvhxvwiu.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\70rcroib6t-ub07r2b239.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\y7ov4s5ddf-fvhpjtyr6v.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\c7ed8tia6b-b7pk76d08c.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\yu3skrly8p-fsbi9cje9m.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\266clb5adq-rzd6atqjts.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\bsy22l8pc0-ee0r1s7dh0.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\rkckzbk22l-dxx9fxp4il.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\9w3mqyifx3-jd9uben2k1.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\wxskehltcq-khv3u5hwcm.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\25dv5ieppf-r4e9w2rdcm.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\0395u5ggna-lcd1t2u6c8.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\5r0rly5kt9-c2oey78nd0.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\3t63xuzmvd-tdbxkamptv.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\yugdvsc2zy-j5mq2jizvt.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\kpiv5enss4-06098lyss8.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\ld8kfcj5ct-nvvlpmu67g.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\khri8zls7g-s35ty4nyc5.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\er6kaeqdc0-pj5nd1wqec.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\fjhbcyg4xo-46ein0sx1k.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\rtb1vas2qk-v0zj4ognzu.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\sypa85u1k6-37tfw0ft22.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\y8m64hwlo0-hrwsygsryq.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\74riyizn7h-pk9g2wxc8p.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\4dtx773nr1-ft3s53vfgj.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\v8hpx5y1qh-6cfz1n2cew.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\3ssptjq95i-6pdc2jztkx.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\3s2mwv3t2t-493y06b0oq.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\1m3ueux2sv-iovd86k7lj.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\90bais0qha-vr1egmr9el.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\cl7krhs67m-kbrnm935zg.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\0th25vix0i-jj8uyg4cgr.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\cmkusocy15-y7v9cxd14o.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\x9ylzbnnsk-notf2xhcfb.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\1j4vggrc8j-h1s4sie4z3.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\amhpajgk1i-63fj8s7r0e.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\rsgl86eqly-0j3bgjxly4.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\a83t559k02-47otxtyo56.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\phlb9i9bsc-4v8eqarkd7.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\jazrm8mv6j-356vix0kms.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\a2icgbof5v-83jwlth58m.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\0r3ws1acd4-mrlpezrjn3.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\saw96fsmly-lzl9nlhx6b.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\acdtftbp7x-ag7o75518u.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\6qsl70vow1-x0q3zqp4vz.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\59ayc66el1-0i3buxo5is.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\xpwizsh7hy-o1o13a6vjx.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\g4kdg7pmoe-ttgo8qnofa.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\3zovbb4s2g-2z0ns9nrw6.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\djd9xa8aqq-muycvpuwrr.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\gwmhdx3o4o-87fc7y1x7t.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\pcwkdhzvbi-mlv21k5csn.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\htx036siau-loaoogxlto.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\compressed\wmustakbj0-loaoogxlto.gz
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\CafeRest.E07303DC.Up2Date
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\CafeRestaurant.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\refint\CafeRestaurant.dll
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\CafeRestaurant.pdb
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\CafeRestaurant.genruntimeconfig.cache
+C:\Users\AMINE BN\Downloads\Projet donnet\ASP_NET_MVC\obj\Debug\net9.0\ref\CafeRestaurant.dll
